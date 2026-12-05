@@ -1,0 +1,20 @@
+{
+  "name": "xls2xlsx",
+  "package": "xls2xlsx",
+  "version": "1.0.0",
+  "title": "مكتبة xls2xlsx — مكتبة xls2xlsx للغة APL للغة APL",
+  "description": "مكتبة xls2xlsx للغة APL. كلمات عربية للغة APL تلف حزمة xls2xlsx.",
+  "entry": "xls2xlsx_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "xls2xlsx"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "xls2xlsx"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-xls2xlsx"
+}
