@@ -3,7 +3,7 @@
  "package": "xls2xlsx",
  "version": "1.0.0",
  "title": "مكتبة xls2xlsx للغة APL",
- "description": "مكتبة xls2xlsx للغة APL. كلمات عربية للغة APL تلف حزمة xls2xlsx.",
+ "description": "تحويل ملفات Excel القديمة إلى xlsx بأسماء عربية: الأوراق والبيانات.",
  "entry": "xls2xlsx_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
