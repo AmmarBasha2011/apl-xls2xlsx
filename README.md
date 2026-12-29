@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة xls2xlsx للغة APL
 
 مكتبة xls2xlsx للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `xls2xlsx`.
